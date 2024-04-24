@@ -46,7 +46,7 @@ Because conversion to string is the only way to print without integer overflow i
 | Digits    | Vint addition    | Python addition    |
 |:----------|-----------------:|-------------------:|
 | 300       | 1,328μs          | 2μs                |
-| 3,000     | 60,586ms         | 123μs              |
+| 3,000     | 60,586μs         | 123μs              |
 | 30,000    | 4,406ms          | 13ms               |
 | 300,000   | 445,600ms        | 36ms               |
 
