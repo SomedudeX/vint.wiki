@@ -34,10 +34,10 @@ The following chart shows the performance difference between the vint library an
 
 | N         | Vint addition    | Python addition    |
 |:----------|-----------------:|-------------------:|
-| 1,000     | 467μs            | 77μs               |
-| 10,000    | 27ms             | 2ms                |
-| 100,000   | 943ms            | 176ms              |
-| 1,000,000 | 86,918ms         | 17,474ms           |
+| 1,000     | 112μs            | 77μs               |
+| 10,000    | 4ms              | 2ms                |
+| 100,000   | 234ms            | 176ms              |
+| 1,000,000 | 23,782ms         | 17,474ms           |
 
 ## Conversion Performance
 
